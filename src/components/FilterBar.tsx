@@ -37,7 +37,7 @@ export default function FilterBar({
             className={clsx(
               'rounded-md px-3 py-1 text-sm font-medium transition',
               filter === f.value
-                ? 'bg-white text-indigo-600 shadow-sm'
+                ? 'bg-white text-red-600 shadow-sm'
                 : 'text-gray-500 hover:text-gray-800'
             )}
           >
@@ -49,7 +49,7 @@ export default function FilterBar({
       <button
         onClick={onClearCompleted}
         disabled={completedCount === 0}
-        className="text-sm text-gray-500 transition hover:text-red-600 disabled:cursor-not-allowed disabled:text-gray-300 disabled:hover:text-gray-300"
+        className="text-sm text-gray-500 transition hover:text-red-700 disabled:cursor-not-allowed disabled:text-gray-300 disabled:hover:text-gray-300"
       >
         Clear completed
       </button>

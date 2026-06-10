@@ -32,7 +32,7 @@ export default function TodoItem({ todo, onToggle, onDelete, onUpdate }: TodoIte
   return (
     <li
       className={clsx(
-        'group flex items-center gap-3 rounded-lg border border-gray-100 bg-white px-3 py-3 transition hover:border-indigo-200 hover:shadow-sm',
+        'group flex items-center gap-3 rounded-lg border border-gray-100 bg-white px-3 py-3 transition hover:border-red-200 hover:shadow-sm',
         todo.completed && 'opacity-70'
       )}
     >
@@ -41,8 +41,8 @@ export default function TodoItem({ todo, onToggle, onDelete, onUpdate }: TodoIte
         className={clsx(
           'flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 transition',
           todo.completed
-            ? 'border-indigo-600 bg-indigo-600 text-white'
-            : 'border-gray-300 hover:border-indigo-400'
+            ? 'border-red-600 bg-red-600 text-white'
+            : 'border-gray-300 hover:border-red-400'
         )}
         aria-label={todo.completed ? 'Mark as incomplete' : 'Mark as complete'}
       >
@@ -57,7 +57,7 @@ export default function TodoItem({ todo, onToggle, onDelete, onUpdate }: TodoIte
           onChange={(e: React.ChangeEvent<HTMLInputElement>) => setDraft(e.target.value)}
           onKeyDown={handleKey}
           onBlur={saveEdit}
-          className="flex-1 rounded border border-indigo-300 bg-white px-2 py-1 outline-none focus:ring-2 focus:ring-indigo-100"
+          className="flex-1 rounded border border-red-300 bg-white px-2 py-1 outline-none focus:ring-2 focus:ring-red-100"
         />
       ) : (
         <span
@@ -83,7 +83,7 @@ export default function TodoItem({ todo, onToggle, onDelete, onUpdate }: TodoIte
         ) : (
           <button
             onClick={() => setEditing(true)}
-            className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-indigo-600"
+            className="rounded p-1.5 text-gray-400 hover:bg-gray-100 hover:text-red-600"
             aria-label="Edit todo"
           >
             <Pencil className="h-4 w-4" />

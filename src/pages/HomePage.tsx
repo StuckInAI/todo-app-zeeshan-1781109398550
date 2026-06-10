@@ -54,10 +54,10 @@ export default function HomePage() {
   const completedCount = todos.length - activeCount;
 
   return (
-    <div className="min-h-full bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+    <div className="min-h-full bg-gradient-to-br from-red-50 via-white to-rose-50">
       <div className="mx-auto max-w-2xl px-4 py-12">
         <header className="mb-8 flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-lg shadow-indigo-200">
+          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-red-600 text-white shadow-lg shadow-red-200">
             <ListTodo className="h-6 w-6" />
           </div>
           <div>
@@ -66,7 +66,7 @@ export default function HomePage() {
           </div>
         </header>
 
-        <div className="rounded-2xl bg-white p-6 shadow-xl shadow-indigo-100/50 ring-1 ring-gray-100">
+        <div className="rounded-2xl bg-white p-6 shadow-xl shadow-red-100/50 ring-1 ring-gray-100">
           <TodoInput onAdd={addTodo} />
 
           <div className="mt-6">
